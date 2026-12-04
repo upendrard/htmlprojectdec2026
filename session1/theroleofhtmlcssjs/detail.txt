@@ -1,0 +1,9 @@
+இதில்:
+- HTML – Heading, Text, Button உருவாக்குகிறது.
+- CSS – அவற்றுக்கு Design கொடுக்கிறது.
+- JavaScript – Button Click செய்தால் செயல்பட வைக்கிறது.
+5. முக்கியமான வேறுபாடு
+HTML	                       CSS	                                      JavaScript
+Structure	                 Styling	                                 Functionality
+Markup Language	        Style Sheet Language	                       Programming Language
+Content உருவாக்கும்	       அழகுபடுத்தும்	                           செயல்படுத்தும்
