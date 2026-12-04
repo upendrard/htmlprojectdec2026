@@ -1,0 +1,107 @@
+How the Web Works 🌐 (வலைத்தளம் எப்படி வேலை செய்கிறது?)
+Java Full Stack Developer ஆக விரும்புகிறாய் அல்லவா? இந்த concept உனக்கு மிகவும் முக்கியம்.
+
+நான் உனக்கு அடிப்படையிலிருந்து ஒரு குழந்தைக்குச் சொல்வது போல விளக்குகிறேன்.
+1. முதலில் Web என்றால் என்ன?
+நாம் தினமும் பயன்படுத்தும்:
+- Google
+- YouTube
+- Amazon
+- Facebook
+- Instagram
+இவை எல்லாமே Web Applications அல்லது Websites.
+
+Web என்பது Internet வழியாக Browser மற்றும் Server இடையே தகவல்களைப் பரிமாறிக்கொள்ள உதவும் ஒரு அமைப்பு.
+2. நாம் Google-ல் ஒரு website open செய்தால் என்ன நடக்கிறது?
+உதாரணத்திற்கு Browser-ல்:
+
+www.google.com
+
+என்று type செய்கிறாய்.
+1. Client (Browser)
+Chrome-ல் www.google.com type செய்கிறாய்
+HTTP / HTTPS Request
+
+2. Internet + DNS
+Google server-ன் IP address கண்டுபிடிக்கப்படுகிறது
+
+3. Web Server
+Request-ஐ பெற்று பதில் தயாரிக்கிறது
+
+4. Database
+தேவையான தகவல்கள் பெறப்படுகின்றன
+HTTP Response
+
+5. Browser
+HTML, CSS, JavaScript மூலம் Website காட்டப்படுகிறது
+
+3. முக்கியமான 6 Concepts
+1. Client
+நீ பயன்படுத்தும் device மற்றும் Browser.
+
+Example:
+- Mobile
+- Laptop
+- Chrome
+- Firefox
+2. Server
+Client அனுப்பும் Request-ஐப் பெற்று Response கொடுக்கும் Computer.
+
+உதாரணம்: Google Server.
+3. DNS (Domain Name System)
+DNS என்பது Internet-ன் Phone Book மாதிரி.
+
+உதாரணம்:
+
+google.com → IP Address
+
+நமக்கு website பெயர் ஞாபகம் இருக்கும். Computer-க்கு IP Address தேவைப்படும்.
+4. HTTP / HTTPS
+இவை Browser மற்றும் Server இடையே தகவல் பரிமாறுவதற்கான Protocols.
+- HTTP = HyperText Transfer Protocol
+- HTTPS = Secure HTTP
+HTTPS தகவல் பரிமாற்றத்தை encryption மூலம் பாதுகாக்கிறது.
+5. Database
+Website-ன் தகவல்களைச் சேமித்து வைக்கும் இடம்.
+
+உதாரணம்:
+- Username
+- Password Hash
+- Product Details
+- Orders
+- Customer Details
+6. API
+API என்பது Frontend மற்றும் Backend இடையே தகவல்களைப் பரிமாற உதவும் interface.
+
+உதாரணம்:
+
+Frontend → GET /products
+
+Backend → Product List JSON Response.
+4. Java Full Stack-ல் இவை எப்படி இணைகின்றன?
+நீ ஒரு Shopping Website உருவாக்குகிறாய் என்று வைத்துக்கொள்வோம்.
+Frontend
+HTML + CSS + JavaScript + React
+User பார்க்கும் பகுதி
+REST API / HTTP
+
+Backend
+Java + Spring Boot
+Business Logic செயல்படும் பகுதி
+SQL Queries
+
+Database
+MySQL
+Data சேமிக்கப்படும் பகுதி
+
+இதுதான் Full Stack Development-ன் அடிப்படை அமைப்பு.
+5. ஒரு Practical Example
+நீ Amazon-ல் ஒரு Product பார்க்கிறாய்.
+1. Browser-ல் Amazon open செய்கிறாய்.
+2. Product மீது Click செய்கிறாய்.
+3. React Frontend API Request அனுப்புகிறது.
+4. Java Spring Boot Request-ஐப் பெறுகிறது.
+5. MySQL-ல் Product Details தேடுகிறது.
+6. Backend JSON Response அனுப்புகிறது.
+7. React அந்த Product-ஐ Browser-ல் காட்டுகிறது.
+இதுதான் Client-Server Communication.
