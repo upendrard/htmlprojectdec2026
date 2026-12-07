@@ -1,0 +1,45 @@
+/* eb13bc */
+/* eb-red channel from 0 to FF */
+/* 13 red channel from 0 to FF */
+/* bc- red channel from 0 to FF */
+
+/* 0 1 2 3 4 5 6 7 8 9 A B C D E F */
+
+
+/* dec to hex */
+/* 5  -> 5 */
+/* 10 -> A */
+
+/* 255 -> FF */
+
+/* rgb(0,0,0) */
+|
+/* #000000 black*/
+
+
+/* rgb(255,255,0) */
+
+/* #ffff00 */
+
+
+body {
+  background-color: #014f87;
+}
+p {
+  color: magenta;
+}
+
+a {
+  color: cyan;
+  background-color: magenta;
+}
+
+h2 {
+  color: orangered;
+  background-color: olive;
+}
+
+h1 {
+  color: teal;
+  background-color: yellow;
+}

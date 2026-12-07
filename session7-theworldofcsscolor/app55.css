@@ -1,0 +1,15 @@
+/* rgba(105,10,214,0.4)alpha channel transparency 0 to 1 */
+
+
+body {
+  background-color: yellow;
+}
+
+h2 {
+  background-color: rgba(212, 0, 255, 0.279);
+}
+
+h1 {
+  background-color: rgb(0, 255, 255);
+  opacity: 0.5;
+}
