@@ -5,3 +5,9 @@ div {
 /* p {
   border: inherit;
 } */
+
+ul{
+    color:yellow;  
+}
+
+/* inherited from ul */
