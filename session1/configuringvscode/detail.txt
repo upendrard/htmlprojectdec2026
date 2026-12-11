@@ -1,4 +1,647 @@
 
 vscode
 code->preferences->settings
-live server install
+live server install 
+
+========================================================================
+       18-WEEK FRONTEND DEVELOPER ROADMAP (WITH TYPESCRIPT)
+========================================================================
+
+PHASE 1: FOUNDATION - HTML5 & CSS3 (Weeks 1 - 4)
+------------------------------------------------------------------------
+Goal: Core web technologies-la strong aaganum. Frameworks-kulla 
+straight-aa poga koodadhu.
+
+* HTML5:
+  - Semantic tags (<header>, <nav>, <main>, <section>, <article>, <footer>)
+  - Forms, Input types, Built-in Form Validation
+  - SEO basics & Web Accessibility (ARIA attributes, alt text)
+
+* CSS3:
+  - Box Model (Margin, Border, Padding, Content)
+  - Flexbox & CSS Grid (Layout design-kku romba mukkiyam)
+  - Positioning (static, relative, absolute, fixed, sticky)
+  - Responsive Design (Media Queries, Mobile-first approach, rem/em units)
+  - CSS Variables, Transitions & Keyframe Animations
+
+* Mini Project (Week 4):
+  - Personal Portfolio page illana oru Restaurant Landing Page-a 
+    pure HTML & CSS mattum use panni responsive-aa build pannunga.
+
+
+PHASE 2: JAVASCRIPT - THE BRAIN (Weeks 5 - 8)
+------------------------------------------------------------------------
+Goal: Frontend-oda logic & interactivity-kku JS romba mukkiyam. Idha 
+nalla kathukitta TypeScript & React romba easy aagidum.
+
+* Core & ES6+ Features:
+  - let / const, Data types, Operators, Loops, Functions
+  - Arrow functions, Template literals, Destructuring
+  - Spread & Rest operators (...)
+  - Array Methods: map(), filter(), reduce(), find(), forEach()
+
+* DOM Manipulation & Events:
+  - Selecting elements (querySelector, getElementById)
+  - Modifying HTML content & CSS styles dynamically
+  - Event Listeners (click, submit, keyup, change) & Event Bubbling
+
+* Asynchronous JavaScript:
+  - Callbacks, Promises, async / await
+  - Fetch API (External API-la irundhu JSON data eduthu screen-la kaatturadhu)
+  - LocalStorage & SessionStorage
+
+* Mini Project (Week 8):
+  - To-Do List App (with LocalStorage), Real-time Weather App (API use panni), 
+    illana oru Interactive Quiz App build pannunga.
+
+
+PHASE 3: CSS FRAMEWORKS (Weeks 9 - 10)
+------------------------------------------------------------------------
+Goal: Pure CSS therinja apram, UI-a fast-aa design panna frameworks 
+kathukonga.
+
+* Tailwind CSS (Main Focus - 1.5 Weeks):
+  - Utility-first CSS workflow
+  - Spacing (p-4, m-2), Flexbox/Grid utilities, Typography, Colors
+  - Responsive prefixes (sm:, md:, lg:, xl:) & Hover/Focus states
+  - Dark mode & Customizing tailwind.config.js
+
+* Bootstrap (Basics - 2 to 3 Days):
+  - Container, Row, Column (12-column Grid system)
+  - Pre-built components (Navbar, Cards, Modals, Buttons)
+
+
+PHASE 4: TYPESCRIPT + REACT.JS (Weeks 11 - 16)
+------------------------------------------------------------------------
+Goal: Modern IT companies-la standard-aa use panra stack. Modhalla 
+TypeScript basics தனியா kathukittu, apram React-oda serthu use pannunga.
+
+* Step 1: TypeScript Basics (Weeks 11 - 12):
+  - Basic Types (string, number, boolean, any, unknown)
+  - Arrays & Tuples typing
+  - Interfaces & Type Aliases (Objects-kku structure define panradhu)
+  - Union Types (|) & Intersection Types (&)
+  - Functions typing (Parameters & Return types) & Generics basics
+
+* Step 2: React.js with TypeScript (.tsx) (Weeks 13 - 16):
+  - Project setup (Vite + React + TypeScript)
+  - JSX/TSX syntax, Functional Components
+  - Props & Typing Component Props
+  - Core Hooks: useState, useEffect, useRef, useMemo, useCallback
+  - Event Handling in TypeScript (onChange, onClick, onSubmit types)
+  - Conditional Rendering & Rendering Lists (keys)
+  - React Router DOM (Multi-page navigation)
+  - State Management: Context API (and basics of Redux Toolkit / Zustand)
+  - API Integration (Axios / Fetch with TypeScript interfaces)
+
+
+PHASE 5: MATERIAL UI + CAPSTONE PROJECT (Weeks 17 - 18)
+------------------------------------------------------------------------
+Goal: Ready-made UI component library kathukittu, oru job-ready 
+portfolio project build panradhu.
+
+* Material UI (MUI):
+  - Installing & setting up MUI with React + TypeScript
+  - Layout components (Box, Container, Grid, Stack)
+  - UI Components (Buttons, TextFields, Dialogs/Modals, Tables, Drawer)
+  - Customizing Themes (createTheme, ThemeProvider)
+
+* Capstone Major Project:
+  - Oru full-fledged E-Commerce Store (Product filter, Search, Cart, Checkout UI) 
+    illana Task Management Dashboard build pannunga.
+  - Tech Stack: React + TypeScript + Tailwind CSS (or Material UI).
+
+
+DAILY / SIDE-BY-SIDE ESSENTIALS
+------------------------------------------------------------------------
+1. Git & GitHub:
+   - Commands: git init, git add, git commit, git push, git pull, branching
+   - Daily practice code-a GitHub repositories-la push pannunga.
+
+2. Deployment (Hosting):
+   - Vercel illana Netlify use panni unga projects-a live-aa host pannunga.
+   - Live links-a resume & LinkedIn-la add pannunga.
+
+3. Daily Routine:
+   - Minimum 1.5 to 2 hours coding practice (Video paakuradhu mattum podhadhu).
+
+
+FREE LEARNING RESOURCES
+------------------------------------------------------------------------
+* YouTube (Tamil):
+  - Error Makes Clever
+  - Tutor Joe's Stanley
+  - CyberDude Networks
+
+* Documentation & Practice Websites:
+  - MDN Web Docs (developer.mozilla.org)
+  - React Official Docs (react.dev)
+  - TypeScript Official Docs (typescriptlang.org)
+  - FreeCodeCamp (freecodecamp.org)
+  - W3Schools (w3schools.com)
+======================================================================== 
+
+
+================================================================================
+       126-DAY COMPLETE FRONTEND DEVELOPER SYLLABUS (DAY 1 TO DAY 126)
+================================================================================
+
+================================================================================
+PHASE 1: HTML5 & CSS3 (DAY 1 TO DAY 28)
+================================================================================
+
+--- WEEK 1: HTML5 COMPLETE ---
+Day 1: Web Basics & Environment Setup
+  - How Internet, Browser, HTTP/HTTPS works
+  - VS Code installation + Extensions (Live Server, Prettier)
+  - Basic HTML5 boilerplate (<!DOCTYPE html>, head, body, meta tags)
+
+Day 2: Text, Links & Media Tags
+  - Headings (h1-h6), Paragraphs (p), Formatting (strong, em, span)
+  - Anchor tags (a - internal, external, target="_blank"), Images (img, alt)
+  - Audio, Video & Iframe tags
+
+Day 3: Lists & Tables
+  - Ordered List (ol), Unordered List (ul), Description List (dl)
+  - Tables (table, thead, tbody, tr, th, td, colspan, rowspan)
+  - Practice: Create a college timetable & restaurant menu using HTML
+
+Day 4: HTML Forms & Input Types
+  - Form tag (action, method), Label, Input types (text, email, password, number, date, radio, checkbox, file)
+  - Textarea, Select dropdown, Button
+  - Practice: Build a Job Application / Registration Form
+
+Day 5: Form Validation & Semantic HTML5
+  - Built-in validation (required, min, max, minlength, maxlength, pattern)
+  - Semantic tags (<header>, <nav>, <main>, <section>, <article>, <aside>, <footer>)
+
+Day 6: SEO Basics, Accessibility & Git Setup
+  - Meta description, Open Graph tags, ARIA roles, Alt attributes
+  - Git installation, GitHub account creation, first repository push (git init, add, commit, push)
+
+Day 7: Week 1 Revision & HTML-Only Project
+  - Revise all HTML tags
+  - Build a multi-page (3 pages) pure HTML website (Home, About, Contact) & push to GitHub
+
+--- WEEK 2: CSS3 BASICS & BOX MODEL ---
+Day 8: CSS Intro & Selectors
+  - Inline, Internal, External CSS
+  - Selectors (Element, Class, ID, Universal, Grouping, Descendant, Pseudo-classes like :hover, :focus)
+
+Day 9: Colors, Typography & Backgrounds
+  - HEX, RGB, RGBA, HSL colors
+  - Google Fonts integration, font-size, font-weight, line-height, text-align, letter-spacing
+  - Background colors, images, background-size, background-position
+
+Day 10: The CSS Box Model (Most Important)
+  - Content, Padding, Border, Margin
+  - box-sizing: border-box vs content-box
+  - Practice: Design 3 Profile/Product Cards with proper spacing
+
+Day 11: Display Properties & Units
+  - Display: block, inline, inline-block, none
+  - CSS Units: px, %, em, rem, vw, vh (when to use what)
+
+Day 12: CSS Positioning & Z-Index
+  - position: static, relative, absolute, fixed, sticky
+  - z-index stacking order
+  - Practice: Create a sticky Navbar and a badge icon over a product card
+
+Day 13: Overflow, Shadows & Styling Forms
+  - overflow (hidden, scroll, auto), box-shadow, border-radius
+  - Styling HTML forms and buttons cleanly
+
+Day 14: Week 2 Revision & Mini UI Practice
+  - Clone a simple Login/Signup UI card & Pricing Card using HTML + CSS
+
+--- WEEK 3: FLEXBOX, CSS GRID & RESPONSIVE DESIGN ---
+Day 15: CSS Flexbox - Part 1 (Container)
+  - display: flex, flex-direction, justify-content, align-items, flex-wrap, gap
+
+Day 16: CSS Flexbox - Part 2 (Items)
+  - flex-grow, flex-shrink, flex-basis, align-self, order
+  - Practice: Build a responsive Navigation Bar & Card row using Flexbox
+
+Day 17: CSS Grid - Part 1
+  - display: grid, grid-template-columns, grid-template-rows, repeat(), fr unit, gap
+
+Day 18: CSS Grid - Part 2
+  - grid-column, grid-row spanning, grid-template-areas
+  - Practice: Build a Photo Gallery & Dashboard layout using Grid
+
+Day 19: Responsive Web Design & Media Queries
+  - Mobile-first vs Desktop-first approach
+  - @media queries (breakpoints for mobile, tablet, desktop)
+  - Responsive images & viewport meta tag
+
+Day 20: CSS Variables, Transitions & Transforms
+  - Custom properties (--primary-color), var()
+  - transition property, transform (scale, rotate, translate)
+
+Day 21: CSS Keyframe Animations & Week 3 Revision
+  - @keyframes, animation properties (loading spinner, smooth fade-in)
+  - Make previous Flexbox/Grid layouts 100% mobile responsive
+
+--- WEEK 4: PHASE 1 MINI PROJECT ---
+Day 22: Project Planning & Wireframing
+  - Choose project: Personal Portfolio Website OR Restaurant Landing Page
+  - Sketch layout sections (Navbar, Hero, About/Menu, Services/Gallery, Contact, Footer)
+
+Day 23: Building Header, Navbar & Hero Section
+  - Code semantic HTML + responsive CSS for top sections
+
+Day 24: Building Content Sections (Grid/Flexbox)
+  - Code project/menu cards and features section
+
+Day 25: Building Contact Form & Footer
+  - Style contact section and multi-column footer
+
+Day 26: Mobile Responsiveness & Animations
+  - Test on mobile/tablet screen sizes in Chrome DevTools & fix overflows
+  - Add smooth hover transitions
+
+Day 27: Code Cleanup & GitHub Push
+  - Organize CSS, check accessibility, push final code to GitHub
+
+Day 28: Deployment (Live Link)
+  - Deploy the HTML/CSS website on Netlify or Vercel & verify live URL
+
+
+================================================================================
+PHASE 2: JAVASCRIPT - CORE, DOM & ASYNC (DAY 29 TO DAY 56)
+================================================================================
+
+--- WEEK 5: JAVASCRIPT FUNDAMENTALS ---
+Day 29: JS Intro, Variables & Data Types
+  - Connecting JS to HTML, console.log(), Chrome DevTools Console
+  - var, let, const; Primitive types (String, Number, Boolean, Undefined, Null)
+
+Day 30: Operators & Type Conversion
+  - Arithmetic, Assignment, Comparison (== vs ===), Logical (&&, ||, !)
+  - Implicit vs Explicit type conversion, Template Literals (`Hello ${name}`)
+
+Day 31: Conditional Statements
+  - if, else if, else, Ternary operator (? :), switch statement
+  - Truthy & Falsy values
+
+Day 32: Loops
+  - for loop, while loop, do-while loop, break & continue
+  - Practice: Print patterns, multiplication tables, prime number check
+
+Day 33: Functions
+  - Function declarations, Function expressions, Parameters & Return values
+  - Arrow functions (() => {}), Default parameters, Scope (Global, Function, Block)
+
+Day 34: Arrays - Basics & Loops
+  - Creating arrays, push, pop, shift, unshift, slice, splice, includes, indexOf
+  - Looping through arrays (for...of)
+
+Day 35: Week 5 Practice & Logic Building
+  - Solve 10 basic JS logic problems (Palindrome, Reverse string, Find largest number, Factorial)
+
+--- WEEK 6: ES6+ & MODERN JAVASCRIPT ---
+Day 36: Objects in JavaScript
+  - Key-value pairs, accessing/modifying properties, nested objects
+  - Object.keys(), Object.values(), Object.entries(), for...in loop
+
+Day 37: Destructuring, Spread & Rest Operators
+  - Array & Object destructuring
+  - Spread operator (...) for copying/merging arrays & objects, Rest parameters
+
+Day 38: High-Order Array Methods - Part 1 (Crucial for React)
+  - forEach(), map(), filter() with real examples (filtering products, formatting data)
+
+Day 39: High-Order Array Methods - Part 2
+  - reduce(), find(), findIndex(), some(), every(), sort()
+
+Day 40: String Methods & Math/Date Objects
+  - split(), join(), trim(), replace(), toLowerCase(), substring()
+  - Math.random(), Math.floor(), Date() object
+
+Day 41: Closures, Hoisting & 'this' Keyword
+  - Understanding Execution Context, Hoisting, Closures (basic concept), 'this' in objects vs arrow functions
+
+Day 42: Week 6 Revision & ES6 Exercises
+  - Practice transforming an array of user/product objects using map + filter + reduce
+
+--- WEEK 7: DOM MANIPULATION & EVENTS ---
+Day 43: Understanding DOM & Selecting Elements
+  - What is DOM tree; getElementById, querySelector, querySelectorAll
+
+Day 44: Modifying DOM Content & Styles
+  - innerText, textContent, innerHTML
+  - style property, classList (add, remove, toggle), setAttribute/getAttribute
+
+Day 45: Creating & Removing Elements Dynamically
+  - document.createElement(), appendChild(), append(), remove()
+  - Practice: Dynamically render a list of items from a JS array onto HTML
+
+Day 46: Event Listeners - Part 1
+  - addEventListener (click, dblclick, mouseover, mouseout)
+  - Event object (e.target, e.preventDefault())
+
+Day 47: Event Listeners - Part 2 (Forms & Keyboard)
+  - submit, input, change, keydown, keyup events
+  - Form validation using JavaScript
+
+Day 48: Event Bubbling, Capturing & Event Delegation
+  - How events propagate; using Event Delegation on parent elements (e.g., delete button in a list)
+
+Day 49: Week 7 Mini Practice
+  - Build a Modal Popup, FAQ Accordion, and Live Character Counter using DOM
+
+--- WEEK 8: ASYNCHRONOUS JS & MINI PROJECT ---
+Day 50: Sync vs Async JS & Callbacks
+  - Call Stack, Web APIs, Event Loop (conceptual understanding)
+  - setTimeout, setInterval, Callback hell
+
+Day 51: Promises
+  - Promise states (Pending, Fulfilled, Rejected)
+  - .then(), .catch(), .finally()
+
+Day 52: Async / Await & Error Handling
+  - Writing clean async functions with await
+  - try { ... } catch (error) { ... }
+
+Day 53: Fetch API & Working with JSON
+  - JSON.parse(), JSON.stringify()
+  - Fetching live data from a free public API (JSONPlaceholder / OpenWeather) and displaying in DOM
+
+Day 54: Browser Storage
+  - localStorage (setItem, getItem, removeItem, clear) & sessionStorage
+  - Saving arrays/objects in localStorage using JSON
+
+Day 55: Phase 2 Mini Project - Day 1 (Build)
+  - Build EITHER:
+    Option A: To-Do List App (Add, Edit, Delete, Filter, LocalStorage persistence)
+    Option B: Live Weather App (Search city, Fetch API, Dynamic icons/temp)
+
+Day 56: Phase 2 Mini Project - Day 2 (Polish & Deploy)
+  - Handle loading states and invalid input errors
+  - Push to GitHub & deploy live on Vercel/Netlify
+
+
+================================================================================
+PHASE 3: CSS FRAMEWORKS - TAILWIND & BOOTSTRAP (DAY 57 TO DAY 70)
+================================================================================
+
+--- WEEK 9: TAILWIND CSS ---
+Day 57: Tailwind Setup & Utility-First Concept
+  - Why Tailwind; Setup via CDN (for quick practice) & Vite/PostCSS
+  - Understanding utility classes vs traditional CSS
+
+Day 58: Spacing, Sizing & Colors
+  - Padding (p, px, py, pt), Margin (m, mx, my, space-x, space-y)
+  - Width (w-full, max-w-6xl), Height (h-screen), Color palette & shades
+
+Day 59: Typography, Borders & Shadows
+  - Font sizes (text-sm to text-4xl), font-bold, leading, tracking
+  - rounded-lg, border, shadow-md, opacity
+
+Day 60: Flexbox & Grid in Tailwind
+  - flex, justify-between, items-center, gap-4
+  - grid, grid-cols-1, grid-cols-3
+
+Day 61: Responsive Design & State Modifiers
+  - Breakpoints: sm:, md:, lg:, xl: (Mobile-first in Tailwind)
+  - Hover, focus, active, group-hover states
+
+Day 62: Dark Mode & Custom Configuration
+  - dark: prefix; customizing colors/fonts in tailwind.config.js
+
+Day 63: Week 9 Project - Tailwind Landing Page
+  - Build a modern SaaS or Agency Landing Page purely with Tailwind CSS & deploy
+
+--- WEEK 10: BOOTSTRAP BASICS & REVISION ---
+Day 64: Bootstrap Setup & 12-Column Grid System
+  - Bootstrap CDN setup; container, row, col-md-6, col-lg-4
+  - Responsive grid behavior
+
+Day 65: Bootstrap Utility Classes & Typography
+  - Spacing utilities (m-3, p-4, mt-5), text utilities, colors (primary, success, danger)
+
+Day 66: Bootstrap Pre-built Components
+  - Navbar, Cards, Buttons, Badges, Alerts, Forms
+
+Day 67: Bootstrap Interactive Components
+  - Modal, Carousel, Accordion, Dropdown (using Bootstrap JS bundle)
+
+Day 68: Tailwind vs Bootstrap Comparison & Practice
+  - Build a quick Admin Dashboard template using Bootstrap Grid & Cards
+
+Day 69: Phase 1 - 3 Complete Revision
+  - Review HTML semantics, CSS Grid/Flexbox, JS Array methods, Async/Await, Tailwind
+
+Day 70: Rest / Buffer Day & GitHub Profile Cleanup
+  - Organize all Phase 1-3 repositories with proper README files
+
+
+================================================================================
+PHASE 4: TYPESCRIPT + REACT.JS (DAY 71 TO DAY 112)
+================================================================================
+
+--- WEEK 11: TYPESCRIPT FUNDAMENTALS (STANDALONE) ---
+Day 71: Why TypeScript & Setup
+  - Problems with dynamic typing in JS; Installing TypeScript (npm install -g typescript)
+  - tsconfig.json basics, compiling .ts to .js (tsc)
+
+Day 72: Basic Types & Type Inference
+  - string, number, boolean, any, unknown, void, null, undefined
+  - Type inference vs Explicit type annotations
+
+Day 73: Arrays, Tuples & Enums
+  - Typed arrays (number[], Array<string>), Readonly arrays
+  - Tuples ([string, number]), Enums (numeric & string enums)
+
+Day 74: Functions in TypeScript
+  - Typing function parameters and return types
+  - Optional parameters (?), Default parameters, void & never return types
+
+Day 75: Objects, Type Aliases & Interfaces
+  - Defining object shapes using `type` and `interface`
+  - Optional properties (?), readonly properties, extending interfaces
+
+Day 76: Union, Intersection & Literal Types
+  - Union types (string | number), Type Narrowing (typeof checks)
+  - Intersection types (&), Literal types ("loading" | "success" | "error")
+
+Day 77: Generics Basics & Week 11 Practice
+  - Writing reusable Generic functions (<T>) and Generic interfaces
+  - Practice: Write typed utility functions & data models in TypeScript
+
+--- WEEK 12: REACT.JS FOUNDATIONS WITH TYPESCRIPT (.TSX) ---
+Day 78: React Setup (Vite + React + TypeScript)
+  - Creating a project with `npm create vite@latest` (React + TS template)
+  - Folder structure (src, main.tsx, App.tsx, index.html), Virtual DOM concept
+
+Day 79: JSX / TSX Syntax & Functional Components
+  - Rules of JSX/TSX, Expressions inside {}
+  - Creating and exporting modular Functional Components
+
+Day 80: Props & Typing Component Props
+  - Passing data from Parent to Child
+  - Defining `interface Props` for strings, numbers, booleans, arrays, and optional props
+  - `React.ReactNode` for children prop
+
+Day 81: Conditional Rendering & Rendering Lists
+  - Rendering with ternary (? :) and && operators
+  - Rendering arrays using `.map()` with proper unique `key` props
+
+Day 82: State Management with `useState` Hook
+  - How state triggers re-renders; `useState` with inferred & explicit types (`useState<User | null>(null)`)
+  - Updating objects & arrays immutably in state
+
+Day 83: Event Handling in React + TypeScript
+  - Handling onClick, onChange, onSubmit
+  - Typing events (`React.ChangeEvent<HTMLInputElement>`, `React.FormEvent<HTMLFormElement>`)
+
+Day 84: Week 12 Mini App - Interactive Counter & Typed Form
+  - Build a Multi-step Form or Expense Entry App using React + TS + Tailwind
+
+--- WEEK 13: REACT HOOKS & COMPONENT PATTERNS ---
+Day 85: `useEffect` Hook - Part 1
+  - Component lifecycle & side effects
+  - Dependency array explained: no array, empty array `[]`, with dependencies `[id]`
+
+Day 86: `useEffect` Hook - Part 2 & Cleanup
+  - Fetching API data inside `useEffect`
+  - Cleanup functions (clearing timers/event listeners)
+
+Day 87: Controlled vs Uncontrolled Components & `useRef`
+  - Building controlled forms; using `useRef<HTMLInputElement>(null)` for DOM access & mutable values
+
+Day 88: Lifting State Up & Component Communication
+  - Passing callback functions as props (`onDelete: (id: string) => void`)
+  - Sharing state between sibling components
+
+Day 89: Custom Hooks
+  - Extracting reusable logic into custom hooks (e.g., `useFetch<T>`, `useLocalStorage<T>`)
+
+Day 90: Performance Hooks (`useMemo` & `useCallback`)
+  - When re-renders hurt performance; memoizing expensive calculations & functions
+
+Day 91: Week 13 Mini Project - Movie/GitHub User Search App
+  - Fetch real API data with TypeScript interfaces, loading spinner, and error handling
+
+--- WEEK 14: ROUTING & GLOBAL STATE MANAGEMENT ---
+Day 92: React Router DOM - Setup & Basic Routing
+  - Installing `react-router-dom`; BrowserRouter, Routes, Route, Link, NavLink
+
+Day 93: Dynamic Routes & Navigation Hooks
+  - URL Parameters (`useParams`), Query Strings (`useSearchParams`), Programmatic navigation (`useNavigate`)
+
+Day 94: Nested Routes & Protected Routes
+  - Shared layouts using `<Outlet />`, 404 Not Found page, creating an Auth/Protected route wrapper
+
+Day 95: Props Drilling Problem & Context API
+  - Creating typed Context (`createContext`), Provider component, `useContext` hook
+  - Practice: Build a Theme (Dark/Light) or Auth Context
+
+Day 96: Global State Basics (Redux Toolkit OR Zustand)
+  - Understanding Store, Actions, Reducers / Slices (with TypeScript)
+  - Building a simple Shopping Cart state
+
+Day 97: Week 14 Practice - Multi-Page App with Cart Context
+  - Connect routing + global state in a small product catalog app
+
+Day 98: Week 14 Revision & Debugging Practice
+  - Practice fixing common React + TS errors (type mismatches, infinite useEffect loops)
+
+--- WEEK 15: API INTEGRATION & FORMS IN REACT ---
+Day 99: Axios Setup & Typed API Services
+  - Installing Axios; creating an axios instance, interceptors, typing API responses
+
+Day 100: CRUD Operations in React (GET, POST, PUT, DELETE)
+  - Building a complete CRUD interface connected to a mock REST API (JSON Server / MockAPI)
+
+Day 101: Optimistic UI Updates, Loading & Error Boundaries
+  - Skeleton loaders, toast notifications, handling network failures gracefully
+
+Day 102: Form Management & Validation (React Hook Form + Zod)
+  - Installing `react-hook-form` & `zod`; schema-based validation with TypeScript inference
+
+Day 103: Authentication Flow in Frontend
+  - Login/Register flow, storing JWT tokens, attaching tokens to API headers, Logout
+
+Day 104: Environment Variables & Security Basics
+  - `.env` files in Vite (`import.meta.env.VITE_API_URL`), keeping API keys safe
+
+Day 105: Week 15 Review & Code Refactoring
+  - Refactor earlier React code into clean folder structure (`components/`, `pages/`, `hooks/`, `types/`, `services/`)
+
+--- WEEK 16: REACT + TYPESCRIPT INTERMEDIATE PROJECT ---
+Day 106: Project Setup & Architecture
+  - Build a Full-Featured Task Manager (Kanban/Todo) or Blog App
+  - Set up Vite + React + TS + Tailwind + React Router
+
+Day 107: Defining TypeScript Interfaces & State Store
+  - Create types (`Task`, `User`, `FilterStatus`) and Context/Zustand store
+
+Day 108: Building Core UI Components
+  - Build reusable Modal, Form, Card, and Filter bar components
+
+Day 109: Implementing Full CRUD + LocalStorage / API Sync
+  - Add, edit, delete, search, filter, and persist tasks
+
+Day 110: Responsive Polish & Edge Cases
+  - Empty states, form validation, mobile responsiveness
+
+Day 111: GitHub Push & README Documentation
+  - Write clean README with screenshots & tech stack details
+
+Day 112: Deploy Intermediate Project
+  - Deploy on Vercel, test all routes and features on mobile & desktop
+
+
+================================================================================
+PHASE 5: MATERIAL UI + CAPSTONE PROJECT + JOB PREP (DAY 113 TO DAY 126)
+================================================================================
+
+--- WEEK 17: MATERIAL UI (MUI) ---
+Day 113: Material UI Setup & Layout Components
+  - Installing `@mui/material`, `@emotion/react`, `@emotion/styled`, `@mui/icons-material`
+  - Using `Box`, `Container`, `Grid`, `Stack`, `sx` prop
+
+Day 114: MUI Typography, Buttons & Inputs
+  - `Typography`, `Button`, `IconButton`, `TextField`, `Select`, `Checkbox`, `Switch`
+
+Day 115: MUI Navigation & Surface Components
+  - `AppBar`, `Toolbar`, `Drawer` (Sidebar), `Card`, `Paper`, `Tabs`
+
+Day 116: MUI Feedback & Data Display Components
+  - `Dialog` (Modals), `Snackbar` (Toasts), `Alert`, `CircularProgress`, `Table`, `Chip`, `Avatar`
+
+Day 117: Customizing MUI Themes
+  - `createTheme` & `ThemeProvider`; customizing primary/secondary colors, typography, and dark mode
+
+Day 118: Integrating MUI with TypeScript Forms
+  - Building a clean Admin User Management Form & Table using MUI + TypeScript
+
+Day 119: Week 17 Mini Dashboard UI
+  - Combine AppBar + Sidebar Drawer + Stat Cards + Data Table into an Admin UI
+
+--- WEEK 18: FINAL CAPSTONE PROJECT & CAREER LAUNCH ---
+Day 120: Capstone Project Kickoff (E-Commerce Store OR SaaS Admin Dashboard)
+  - Initialize Vite + React + TypeScript + Tailwind CSS (or Material UI)
+  - Design folder architecture & define all TypeScript models
+
+Day 121: Building Product/Data Listing, Search & Multi-Filters
+  - Implement category filter, price/status sort, and real-time search
+
+Day 122: Building Cart / Detail Views & Routing
+  - Product detail page, Add to Cart, Quantity update, Price calculation
+
+Day 123: Checkout / Form Flow & Authentication UI
+  - Multi-step checkout or profile settings with proper validation
+
+Day 124: UI/UX Polish, Animations & Full Responsiveness
+  - Check every screen size, fix alignment issues, add loading skeletons
+
+Day 125: Final Deployment & Portfolio Integration
+  - Deploy Capstone on Vercel; add all 3 deployed projects to your Portfolio website
+
+Day 126: Resume, LinkedIn & Interview Readiness
+  - Update Resume with Frontend skills & live project links
+  - Update GitHub profile & LinkedIn; start applying for Frontend / React Developer roles!
+
+================================================================================
