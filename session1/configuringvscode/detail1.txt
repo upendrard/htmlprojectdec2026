@@ -501,3 +501,182 @@ Day 126: Resume, LinkedIn & Interview Readiness
   - Update GitHub profile & LinkedIn; start applying for Frontend / React Developer roles!
 
 ================================================================================
+
+
+
+
+
+====================================================================
+JAVA FULL STACK DEVELOPER - 150-DAY DAILY ROADMAP (DAY 1 TO DAY 150)
+====================================================================
+
+--------------------------------------------------------------------
+MONTH 1: CORE JAVA, MODERN JAVA & VERSION CONTROL (DAYS 1 - 30)
+--------------------------------------------------------------------
+Day 01: JDK 21/25 Setup, First Java Program, JVM vs JRE vs JDK, Data Types & Variables
+Day 02: Operators, Control Flow (if-else, switch expressions), Loops & Pattern Logic
+Day 03: Arrays (1D & 2D), Memory Layout (Stack vs Heap), Methods & Pass-by-Value
+Day 04: Strings in Depth (String Pool, Immutability, StringBuilder vs StringBuffer)
+Day 05: OOP Part 1 - Classes, Objects, Constructors, 'this' keyword, Static vs Instance
+Day 06: OOP Part 2 - Encapsulation, Inheritance, 'super' keyword, Method Overloading vs Overriding
+Day 07: OOP Part 3 - Abstraction, Abstract Classes vs Interfaces, Default/Static Methods in Interfaces
+Day 08: OOP Part 4 - Polymorphism (Compile-time vs Runtime), Object Class Methods (toString, equals, hashCode)
+Day 09: Exception Handling - Checked vs Unchecked, try-catch-finally, throw vs throws, Custom Exceptions
+Day 10: Collections Part 1 - List Interface, ArrayList vs LinkedList (Internal Working & Time Complexity)
+Day 11: Collections Part 2 - Set Interface, HashSet, LinkedHashSet, TreeSet
+Day 12: Collections Part 3 - Map Interface, HashMap Internal Working (Buckets, Hashing, Treeify), LinkedHashMap
+Day 13: Collections Part 4 - TreeMap, Comparable vs Comparator, Fail-Fast vs Fail-Safe Iterators
+Day 14: Generics (Generic Classes, Methods, Wildcards) & Wrapper Classes (Autoboxing/Unboxing)
+Day 15: Java 8+ Functional Programming - Lambda Expressions & Built-in Functional Interfaces (Predicate, Function, Consumer, Supplier)
+Day 16: Streams API Part 1 - filter, map, flatMap, sorted, distinct, limit
+Day 17: Streams API Part 2 - reduce, collect, groupingBy, partitioningBy, Real-world Stream Coding Problems
+Day 18: Optional Class (Avoiding NullPointerException cleanly) & Java Date/Time API (LocalDate, LocalDateTime)
+Day 19: Modern Java (Java 17/21/25) - Records, Sealed Classes, Text Blocks, Pattern Matching for switch
+Day 20: File I/O & Serialization - FileReader/Writer, BufferedReader, Java NIO.2 (Files, Path)
+Day 21: Multithreading Part 1 - Thread Lifecycle, Thread Class vs Runnable, sleep, join, Daemon Threads
+Day 22: Multithreading Part 2 - Race Condition, synchronized keyword, Volatile, Deadlock Prevention
+Day 23: Concurrency Part 3 - ExecutorService, Thread Pools, Callable & Future
+Day 24: Concurrency Part 4 - CompletableFuture (Async pipelines) & Java 21 Virtual Threads Basics
+Day 25: JDBC Basics - Connecting Java to MySQL/PostgreSQL, Statement vs PreparedStatement, SQL Injection Prevention
+Day 26: Git & GitHub - git init, clone, add, commit, status, log, .gitignore
+Day 27: Git Branching - branch, checkout, merge, rebase basics, Resolving Merge Conflicts, Pull Requests
+Day 28: Mini-Project 1 (Day 1/3) - Console Banking / Library Management System (Design & OOP Models)
+Day 29: Mini-Project 1 (Day 2/3) - Implementing Transactions using Collections, Streams & Custom Exceptions
+Day 30: Mini-Project 1 (Day 3/3) - Adding File/JDBC Persistence, Code Refactoring & Pushing to GitHub
+
+--------------------------------------------------------------------
+MONTH 2: SQL DATABASES & SPRING BOOT BACKEND (DAYS 31 - 60)
+--------------------------------------------------------------------
+Day 31: Relational DB Fundamentals, PostgreSQL/MySQL Setup, DDL & DML Commands, Constraints
+Day 32: SQL Filtering, Aggregations (COUNT, SUM, AVG), GROUP BY, HAVING & Order of Execution
+Day 33: SQL Joins in Depth - INNER, LEFT, RIGHT, FULL OUTER, SELF JOIN & Multi-table Queries
+Day 34: Subqueries, CTEs (WITH clause) & Window Functions (ROW_NUMBER, RANK, DENSE_RANK)
+Day 35: Database Normalization (1NF, 2NF, 3NF), ACID Properties & Transaction Isolation Levels
+Day 36: Database Indexing (B-Tree, Composite Index), Query Execution Plans (EXPLAIN ANALYZE) & Query Tuning
+Day 37: Build Tools - Maven Project Structure, pom.xml, Dependencies, Build Lifecycle & Plugins
+Day 38: Spring Core Part 1 - Inversion of Control (IoC), Dependency Injection (Constructor vs Setter Injection)
+Day 39: Spring Core Part 2 - Spring Beans, Component Scanning, @Configuration, @Bean, Bean Scopes & Lifecycle
+Day 40: Spring Boot Intro - Auto-Configuration, Starter Dependencies, Embedded Tomcat, application.yml
+Day 41: Spring Boot Profiles (dev, test, prod), Externalized Configuration (@Value, @ConfigurationProperties) & Logging (SLF4J)
+Day 42: REST API Fundamentals - HTTP Methods, Status Codes, URL Design Best Practices, Postman Setup
+Day 43: Building REST Controllers - @RestController, @RequestMapping, @PathVariable, @RequestParam, @RequestBody
+Day 44: Layered Architecture - Controller, Service, Repository Pattern & DTO (Data Transfer Object) Mapping
+Day 45: Input Validation - Jakarta Bean Validation (@Valid, @NotNull, @Size, @Email) & Custom Validators
+Day 46: Global Exception Handling - @RestControllerAdvice, @ExceptionHandler & Standardized Error Response JSON
+Day 47: API Documentation - Integrating SpringDoc OpenAPI / Swagger UI for Interactive API Testing
+Day 48: Spring Data JPA Part 1 - ORM Concepts, Hibernate, @Entity, @Id, GenerationType, JpaRepository
+Day 49: Spring Data JPA Part 2 - Derived Query Methods, @Query (JPQL & Native SQL Queries)
+Day 50: JPA Relationships Part 1 - @OneToOne & @OneToMany / @ManyToOne (CascadeTypes, FetchType LAZY vs EAGER)
+Day 51: JPA Relationships Part 2 - @ManyToMany, Join Tables & Preventing Infinite JSON Recursion
+Day 52: JPA Performance - Solving the N+1 Query Problem (JOIN FETCH, @EntityGraph), Pagination & Sorting
+Day 53: Spring Transactions - @Transactional Management, Rollback Rules & Propagation Types
+Day 54: Auditing & Soft Deletes - @CreatedDate, @LastModifiedDate, JPA Auditing & Soft Delete Pattern
+Day 55: File Upload/Download APIs in Spring Boot & Consuming External APIs using RestClient
+Day 56: Mini-Project 2 (Day 1/5) - Expense Tracker / Task Manager API (DB Schema & Entities)
+Day 57: Mini-Project 2 (Day 2/5) - Service Layer Logic, DTOs & CRUD Endpoints
+Day 58: Mini-Project 2 (Day 3/5) - Pagination, Filtering & Custom SQL Report Queries
+Day 59: Mini-Project 2 (Day 4/5) - Global Validation, Exception Handling & Swagger Docs
+Day 60: Mini-Project 2 (Day 5/5) - Postman Collection Testing & GitHub Push with Clean README
+
+--------------------------------------------------------------------
+MONTH 3: SECURITY, TESTING, MICROSERVICES & DEVOPS BASICS (DAYS 61 - 90)
+--------------------------------------------------------------------
+Day 61: Spring Security Part 1 - Architecture, SecurityFilterChain, UserDetailsService & PasswordEncoder (BCrypt)
+Day 62: Spring Security Part 2 - Stateless Authentication & JWT (JSON Web Token) Flow Explained
+Day 63: Implementing JWT Auth - Login/Register Endpoints, Token Generation, JwtAuthenticationFilter
+Day 64: Role-Based Access Control (RBAC) - Securing Endpoints with Roles (ADMIN, USER) & @PreAuthorize
+Day 65: Securing Mini-Project 2 - Adding JWT Auth & User-specific Data Isolation to Task Manager API
+Day 66: Unit Testing Part 1 - JUnit 5 Annotations, Assertions, Parameterized Tests & Test Lifecycle
+Day 67: Unit Testing Part 2 - Mocking Dependencies with Mockito (@Mock, @InjectMocks, when/verify)
+Day 68: Integration Testing - Testing Controllers with @WebMvcTest & MockMvc
+Day 69: Microservices Architecture - Monolith vs Microservices, Decomposition Strategies & Database-per-Service
+Day 70: Service Discovery - Setting up Netflix Eureka Server & Registering Microservices
+Day 71: API Gateway - Spring Cloud Gateway Routing, Filters & Centralized JWT Validation
+Day 72: Synchronous Communication - Calling Services using Spring Cloud OpenFeign & Load Balancing
+Day 73: Centralized Config - Spring Cloud Config Server for Managing Properties Across Services
+Day 74: Fault Tolerance - Resilience4j Circuit Breaker, Retry, Rate Limiter & Fallback Methods
+Day 75: Distributed Tracing - Micrometer & Zipkin for Tracking Requests Across Microservices
+Day 76: Event-Driven Architecture - Apache Kafka Concepts (Topics, Partitions, Producers, Consumers, Brokers)
+Day 77: Spring Boot + Kafka - Building Producer & Consumer Services for Async Order/Notification Events
+Day 78: Caching with Redis - Setting up Redis, @Cacheable, @CachePut, @CacheEvict & TTL Strategies
+Day 79: Docker Part 1 - Containers vs VMs, Images, Containers, Volumes, Networks & Essential CLI Commands
+Day 80: Docker Part 2 - Writing Multi-Stage Dockerfiles for Optimized Spring Boot JAR Images
+Day 81: Docker Compose - Orchestrating Spring Boot + PostgreSQL + Redis + Kafka in One Command
+Day 82: Mini-Project 3 (Day 1/4) - Scalable URL Shortener Service (Base62 Encoding + PostgreSQL)
+Day 83: Mini-Project 3 (Day 2/4) - Adding Redis Caching for High-Speed Redirects
+Day 84: Mini-Project 3 (Day 3/4) - Async Click Analytics Pipeline using Apache Kafka
+Day 85: Mini-Project 3 (Day 4/4) - Containerizing Full URL Shortener Stack with Docker Compose
+Day 86: Backend Revision & Deep Dive - JVM Garbage Collection Basics & Memory Leak Debugging
+Day 87: Backend Mock Interview 1 - Core Java, Collections, Streams & Multithreading Q&A
+Day 88: Backend Mock Interview 2 - SQL Queries, Indexing, Spring Boot & JPA Scenario Q&A
+Day 89: Backend Mock Interview 3 - Microservices, Kafka, Redis & Security Architecture Q&A
+Day 90: Buffer / Catch-up Day & Code Cleanup Across All Backend Repositories
+
+--------------------------------------------------------------------
+MONTH 4: FRONTEND DEVELOPMENT & FULL-STACK INTEGRATION (DAYS 91 - 120)
+--------------------------------------------------------------------
+Day 91: Web Fundamentals - How Browsers Work, HTTP/HTTPS, Semantic HTML5 Tags, Forms & Accessibility
+Day 92: CSS3 Core - Box Model, Selectors, Positioning, Units (rem, em, vh, vw) & Variables
+Day 93: Modern CSS Layouts - Flexbox & CSS Grid Mastery for Responsive Dashboards
+Day 94: Tailwind CSS - Utility-First Styling, Responsive Breakpoints, Dark Mode & Component Styling
+Day 95: JavaScript Part 1 - Execution Context, let/const, Data Types, Functions & Scope/Closures
+Day 96: JavaScript Part 2 - ES6+ Features (Arrow Functions, Destructuring, Spread/Rest, Template Literals)
+Day 97: JavaScript Part 3 - Arrays & Objects Mastery (map, filter, reduce, find, some, every)
+Day 98: JavaScript Part 4 - DOM Manipulation, Events, Event Bubbling/Delegation & LocalStorage
+Day 99: JavaScript Part 5 - Asynchronous JS (Event Loop, Promises, async/await, Fetch API & Error Handling)
+Day 100: React Setup & Core - Vite + React Project Structure, JSX Rules, Functional Components & Props
+Day 101: React State - useState Hook, Event Handling, Controlled Forms & Input Validation
+Day 102: React Side Effects - useEffect Hook, Dependency Array, Cleanup Functions & Fetching API Data
+Day 103: React Lists & Conditional Rendering - Dynamic Rendering, Keys, Loading Spinners & Empty States
+Day 104: React Context API - Global State Management for Logged-in User & Theme (Avoiding Prop Drilling)
+Day 105: React Custom Hooks - Extracting Reusable Logic (e.g., useFetch, useAuth)
+Day 106: React Router - Client-Side Routing, Dynamic Params, Nested Routes & Protected Routes for Auth
+Day 107: Axios & API Layer - Creating Axios Instances, Request/Response Interceptors for JWT Tokens
+Day 108: Spring Boot CORS & Full-Stack Auth Flow - Handling CORS, Login, Token Storage & Auto-Logout on 401
+Day 109: UI Polish - Toast Notifications, Modal Dialogs, Pagination Controls & Search/Filter UI
+Day 110: Full-Stack Integration Project (Day 1/5) - React Login & Registration Pages Connected to Backend
+Day 111: Full-Stack Integration Project (Day 2/5) - Building the Main Task/Expense Dashboard UI
+Day 112: Full-Stack Integration Project (Day 3/5) - Connecting Create, Update & Delete Operations with Axios
+Day 113: Full-Stack Integration Project (Day 4/5) - Adding Search, Category Filters & Pagination UI
+Day 114: Full-Stack Integration Project (Day 5/5) - Error Boundaries, Responsive Mobile Check & GitHub Push
+Day 115: TypeScript Basics for React (Bonus Edge) - Types, Interfaces, Props Typing & API Response Types
+Day 116: Frontend Performance & Build - Vite Production Build, Lazy Loading & Code Splitting
+Day 117: End-to-End Debugging - Chrome DevTools Network Tab, CORS Errors & Payload Inspection
+Day 118: Full-Stack Mock Interview - JS Event Loop, React Hooks, State Management & API Integration Q&A
+Day 119: DSA Practice Day 1 - Arrays, Strings & Two Pointers (8 Core Interview Problems)
+Day 120: DSA Practice Day 2 - HashMap, HashSet & Sliding Window (8 Core Interview Problems)
+
+--------------------------------------------------------------------
+MONTH 5: SYSTEM DESIGN, CAPSTONE PROJECT & JOB PREP (DAYS 121 - 150)
+--------------------------------------------------------------------
+Day 121: System Design (HLD) Part 1 - Scalability (Vertical vs Horizontal), Load Balancers & Reverse Proxy
+Day 122: System Design (HLD) Part 2 - Caching Strategies (Cache-Aside, Write-Through, Cache Invalidation) & CDN
+Day 123: System Design (HLD) Part 3 - Database Scaling (Read Replicas, Sharding, Partitioning) & SQL vs NoSQL
+Day 124: System Design (HLD) Part 4 - CAP Theorem, Consistent Hashing, Rate Limiting & Message Queues
+Day 125: System Design (LLD) Part 1 - SOLID Principles with Real Java Spring Boot Code Examples
+Day 126: System Design (LLD) Part 2 - Design Patterns (Singleton, Factory, Builder, Strategy, Observer)
+Day 127: System Design Case Study 1 - Designing a Scalable URL Shortener & Rate Limiter
+Day 128: System Design Case Study 2 - Designing an E-Commerce / Food Delivery Order System
+Day 129: Capstone Project (Day 1/14) - Architecture Diagram, Microservices Split & Database Design
+Day 130: Capstone Project (Day 2/14) - Setting up Eureka, API Gateway & User/Auth Microservice (JWT)
+Day 131: Capstone Project (Day 3/14) - Building Product / Restaurant Catalog Microservice + Redis Cache
+Day 132: Capstone Project (Day 4/14) - Building Cart & Order Microservice + OpenFeign Inter-Service Calls
+Day 133: Capstone Project (Day 5/14) - Integrating Apache Kafka for Order Placed -> Notification Service
+Day 134: Capstone Project (Day 6/14) - Adding Resilience4j Circuit Breakers & Global Error Handling
+Day 135: Capstone Project (Day 7/14) - Dockerizing All Backend Microservices + Docker Compose Setup
+Day 136: Capstone Project (Day 8/14) - React Frontend Setup, Tailwind Layout & Auth Pages (Login/Signup)
+Day 137: Capstone Project (Day 9/14) - Building Product Listing, Search, Filters & Product Detail Pages
+Day 138: Capstone Project (Day 10/14) - Building Shopping Cart & Checkout Flow Connected to Order API
+Day 139: Capstone Project (Day 11/14) - Building User Order History & Live Order Status Tracking UI
+Day 140: Capstone Project (Day 12/14) - Building Admin Dashboard (Add/Edit Products & Manage Orders)
+Day 141: Capstone Project (Day 13/14) - End-to-End Integration Testing & Bug Fixing
+Day 142: Capstone Project (Day 14/14) - Writing Detailed Architecture README & Demo Screenshots/Video
+Day 143: CI/CD Basics - GitHub Actions Workflow for Automated Maven Build & JUnit Test Runs
+Day 144: Cloud Deployment Part 1 - Deploying PostgreSQL & Spring Boot Backend on Render / Railway / AWS
+Day 145: Cloud Deployment Part 2 - Deploying React Frontend on Vercel / Netlify & Connecting Live APIs
+Day 146: DSA Practice Day 3 - Stack, Queue, LinkedList & Binary Search (8 Core Interview Problems)
+Day 147: DSA Practice Day 4 - Recursion & Basic Trees/BFS/DFS (6 Core Interview Problems)
+Day 148: ATS-Friendly Resume Building - Highlighting Microservices Capstone, Live Links & Tech Stack
+Day 149: LinkedIn & Naukri Profile Optimization - Headline, About Section, Featured Projects & GitHub Showcase
+Day 150: Final Grand Mock Interview - End-to-End Capstone Architecture Walkthrough + HR & Tech Round Prep
+====================================================================
